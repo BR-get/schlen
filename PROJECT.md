@@ -34,9 +34,9 @@
 
 ## 样式
 
-`style.css` 是唯一的样式表，按区块组织，包含各页面专属样式、响应式规则和暗色模式。主题变量定义在 `:root` 与 `[data-theme="dark"]` 中，主色为海洋蓝 `#007BFF`，点缀色为珊瑚橙 `#FFA726`。暗色偏好保存在 `localStorage.schlen_theme`。
+样式表位于 `css/`：`base.css` 存放通用样式和主题变量，`responsive.css` 存放响应式规则，`dark.css` 存放暗色主题，`fonts.css` 存放字体导入；各页面另有同名样式文件（`index.css`、`culture.css`、`government.css`、`citizens.css`、`news.css`、`support.css`、`down.css`、`pride.css`）。`about.html` 和 `x.html` 只加载通用样式，`404.html` 加载通用样式并使用自己的内联样式。主题变量定义在 `:root` 与 `[data-theme="dark"]` 中，主色为海洋蓝 `#007BFF`，点缀色为珊瑚橙 `#FFA726`。暗色偏好保存在 `localStorage.schlen_theme`。
 
-字体版本在 `style.css` 顶部 `@import` 和 `components.js` 的 `injectCommonHead()` 中各写一份，改动时需要同步。
+字体版本在 `css/fonts.css` 顶部 `@import` 和 `components.js` 的 `injectCommonHead()` 中各写一份，改动时需要同步。
 
 ## 全局约定
 
@@ -50,11 +50,12 @@
 
 ## 新增页面
 
-1. 创建 HTML 文件，`<head>` 包含 charset、viewport、description、title、OG 标签、favicon 和 `style.css`。
+1. 创建 HTML 文件，`<head>` 包含 charset、viewport、description、title、OG 标签、favicon，以及 `css/base.css`、`css/responsive.css`、`css/dark.css` 和页面样式文件。
 2. body 中加入 `#header-root`、`#footer-root`、`#modal-root`；需要评论时加入 `<div id="waline"></div>`。
 3. body 末尾加载 `components.js` 并调用 `initPage('yourPageId')`。
 4. 在 `components.js` 的 `NAV_ITEMS` 或 `FOOTER_LINKS` 中加入新页面。
-5. 如需独立的 Hero 渐变色，在 `style.css` 中添加对应的 page-hero 类。
+5. 在 `css/` 中新增页面样式文件，并在该页面 `<head>` 中引用；通用样式、响应式和暗色样式由所有页面共同加载。
+6. 如需独立的 Hero 渐变色，在新页面样式或 `css/base.css` 中添加对应的 page-hero 类。
 
 ## 本地工作
 

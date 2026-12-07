@@ -1,0 +1,42 @@
+
+/* ===== Support Page Styles (migrated from support.html) ===== */
+.contact-section { margin-bottom: 50px; }
+.contact-section h3 { color: #007BFF; margin-bottom: 25px; padding-bottom: 10px; border-bottom: 2px solid #007BFF; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-bottom: 40px; }
+.contact-card { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); text-align: center; transition: transform 0.3s, box-shadow 0.3s; }
+.contact-card:hover { transform: translateY(-5px); box-shadow: 0 4px 16px rgba(0,0,0,0.15); }
+.contact-icon { font-size: 3em; margin-bottom: 15px; }
+.contact-card h4 { color: #333; margin-bottom: 10px; font-size: 1.3em; }
+.contact-info { color: #007BFF; font-weight: 600; font-size: 1.1em; margin-bottom: 10px; }
+.contact-desc { color: #666; margin-bottom: 20px; line-height: 1.6; }
+.template-section { margin-bottom: 50px; }
+.template-section h3 { color: #007BFF; margin-bottom: 25px; padding-bottom: 10px; border-bottom: 2px solid #007BFF; }
+.template-card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-bottom: 25px; }
+.template-card h4 { color: #333; margin-bottom: 15px; font-size: 1.2em; }
+.template-content p { color: #666; margin-bottom: 10px; }
+.template-body { background: #f5f5f5; padding: 20px; border-radius: 8px; margin: 15px 0; overflow-x: auto; }
+.template-body pre { margin: 0; white-space: pre-wrap; word-wrap: break-word; font-family: 'Courier New', monospace; font-size: 0.9em; line-height: 1.6; color: #333; }
+.copy-btn { width: 100%; padding: 10px; }
+.faq-section { margin-bottom: 50px; }
+.faq-section h3 { color: #007BFF; margin-bottom: 25px; padding-bottom: 10px; border-bottom: 2px solid #007BFF; }
+.faq-item { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-bottom: 15px; }
+.faq-item h4 { color: #333; margin-bottom: 10px; font-size: 1.1em; }
+.faq-item p { color: #666; line-height: 1.6; }
+.faq-item a { color: #007BFF; text-decoration: none; }
+.faq-item a:hover { text-decoration: underline; }
+@media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } }
+[data-theme="dark"] .contact-card { background: var(--card-bg); }
+[data-theme="dark"] .contact-section h3,
+[data-theme="dark"] .template-section h3,
+[data-theme="dark"] .faq-section h3 { color: var(--primary-color); border-bottom-color: var(--primary-color); }
+[data-theme="dark"] .contact-card h4,
+[data-theme="dark"] .template-card h4,
+[data-theme="dark"] .faq-item h4 { color: #e9ecef; }
+[data-theme="dark"] .contact-desc,
+[data-theme="dark"] .template-content p,
+[data-theme="dark"] .faq-item p { color: #adbac7; }
+[data-theme="dark"] .template-card { background: var(--card-bg); }
+[data-theme="dark"] .faq-item { background: var(--card-bg); }
+[data-theme="dark"] .template-body { background: #0a1628; }
+[data-theme="dark"] .template-body pre { color: #adbac7; }
+[data-theme="dark"] .contact-info { color: var(--primary-color); }

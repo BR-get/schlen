@@ -1,0 +1,232 @@
+/* ===== Index Page Styles ===== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.hero-section {
+    background: linear-gradient(rgba(0, 123, 255, 0.7), rgba(0, 123, 255, 0.4)), url('../国旗.png') no-repeat center center/cover;
+    color: var(--text-light);
+    text-align: center;
+    padding: 150px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    position: relative;
+}
+.hero-content {
+    max-width: 800px;
+}
+.hero-content h2 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+.hero-content h2 .highlight {
+    color: var(--accent-color);
+}
+.hero-content p {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+.hero-content .disclaimer {
+    font-size: 0.9em;
+    margin-top: 20px;
+    margin-bottom: 0;
+    padding: 8px 20px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    display: inline-block;
+    font-weight: 400;
+}
+.info-section {
+    padding: 80px 0;
+    text-align: center;
+}
+.info-section.ocean-bg {
+    background-color: var(--secondary-color);
+    color: var(--text-dark);
+}
+.info-section h3 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: var(--primary-color);
+    position: relative;
+    display: inline-block;
+}
+.info-section h3::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background-color: var(--accent-color);
+    border-radius: 2px;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+.info-card {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+.info-card:hover {
+    transform: translateY(-5px);
+}
+.info-card h4 {
+    color: var(--primary-color);
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 10px;
+}
+.info-card p {
+    font-size: 1em;
+    color: var(--text-dark);
+}
+.info-card .description {
+    font-size: 0.9em;
+    line-height: 1.8;
+    color: #555;
+    margin-top: 10px;
+}
+.info-card.full-width {
+    grid-column: 1 / -1;
+}
+.section-desc {
+    color: #555;
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+.hero-section {
+    background: linear-gradient(rgba(0, 123, 255, 0.7), rgba(0, 123, 255, 0.4)), url('国旗.png') no-repeat center center/cover;
+    color: var(--text-light);
+    text-align: center;
+    padding: 150px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    position: relative;
+}
+.hero-content {
+    max-width: 800px;
+}
+.hero-content h2 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+.hero-content h2 .highlight {
+    color: var(--accent-color);
+}
+.hero-content p {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+.hero-content .disclaimer {
+    font-size: 0.9em;
+    margin-top: 20px;
+    margin-bottom: 0;
+    padding: 8px 20px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    display: inline-block;
+    font-weight: 400;
+}
+.info-section {
+    padding: 80px 0;
+    text-align: center;
+}
+.info-section.ocean-bg {
+    background-color: var(--secondary-color);
+    color: var(--text-dark);
+}
+.info-section h3 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: var(--primary-color);
+    position: relative;
+    display: inline-block;
+}
+.info-section h3::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background-color: var(--accent-color);
+    border-radius: 2px;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+.info-card {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+.info-card:hover {
+    transform: translateY(-5px);
+}
+.info-card h4 {
+    color: var(--primary-color);
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 10px;
+}
+.info-card p {
+    font-size: 1em;
+    color: var(--text-dark);
+}
+.info-card .description {
+    font-size: 0.9em;
+    line-height: 1.8;
+    color: #555;
+    margin-top: 10px;
+}
+.info-card.full-width {
+    grid-column: 1 / -1;
+    /* Spans all columns in the grid */
+}
+.section-desc {
+    color: #555;
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
