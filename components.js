@@ -17,7 +17,6 @@ const NAV_ITEMS = [
   { id: 'index', label: '首页', href: 'index.html' },
   { id: 'about', label: '关于', href: 'about.html' },
   { id: 'culture', label: '文化', href: 'culture.html' },
-  { id: 'government', label: '政体', href: 'government.html' },
   { id: 'citizens', label: '公民', href: 'citizens.html' },
   { id: 'news', label: '动态', href: 'news.html' },
   { id: 'support', label: '支持', href: 'support.html' },
@@ -53,7 +52,7 @@ function renderHeader(activePage) {
         <div class="nav-right">
           <ul class="nav-links" id="nav-links">
             ${navLinks}
-            <li><a href="#" id="join-nation-btn" class="btn-join">加入国籍</a></li>
+            <li><a href="https://t.me/+a7w9EUeKBThlY2Y5" target="_blank" class="btn-join">加入交流群</a></li>
           </ul>
           <button id="theme-toggle" class="theme-toggle" title="切换主题">${themeIcon}</button>
         </div>
@@ -90,32 +89,13 @@ function renderFooter() {
         </div>
       </div>
       <p class="copyright">&copy; 2026 Schlen联邦共和国. 保留所有权利</p>
-      <p class="footer-disclaimer">⚠️ 本网站所述"Schlen联邦共和国"为虚构的互联网微国家，仅供娱乐与创意交流，非真实主权国家。但我们认真对待每一份创意与梦想</p>
+      <p class="footer-disclaimer footer-tip">💡 Tip：Schlen 是一个虚构的国度，由社区共同建设，欢迎参与讨论与分享。</p>
       <p class="footer-font-credit">字体：MI Sans · 小米字体</p>
       <p class="footer-music"><iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width=330 height=86 src="//music.163.com/outchain/player?type=2&id=3408342828&auto=0&height=66"></iframe></p>
     </footer>
   `;
 
   document.getElementById('footer-root').innerHTML = html;
-}
-
-function renderJoinModal() {
-  const html = `
-    <div id="join-modal" class="modal">
-      <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        <h3>加入Schlen联邦共和国</h3>
-        <p>您确定要申请加入Schlen联邦共和国吗？</p>
-        <p class="modal-desc">作为世界最新颖的液态民主国家，我们期待您的加入！</p>
-        <div class="modal-actions">
-          <button id="confirm-join" class="btn btn-primary">确认申请</button>
-          <button id="cancel-join" class="btn btn-secondary">取消</button>
-        </div>
-      </div>
-    </div>
-  `;
-
-  document.getElementById('modal-root').innerHTML = html;
 }
 
 // 暗色模式切换
@@ -136,64 +116,6 @@ function initThemeToggle() {
     } else {
       html.setAttribute('data-theme', 'dark');
       localStorage.setItem('schlen_theme', 'dark');
-    }
-  });
-}
-
-// 加入国籍弹窗
-function initJoinModal() {
-  document.addEventListener('click', function(e) {
-    // 打开弹窗
-    const joinBtn = e.target.closest('#join-nation-btn, #join-nation-btn-cta');
-    if (joinBtn) {
-      e.preventDefault();
-      const modal = document.getElementById('join-modal');
-      if (modal) modal.classList.add('active');
-      return;
-    }
-
-    // 关闭弹窗
-    const closeBtn = e.target.closest('.close-btn');
-    if (closeBtn) {
-      const modal = document.getElementById('join-modal');
-      if (modal) modal.classList.remove('active');
-      return;
-    }
-
-    if (e.target.closest('#cancel-join')) {
-      const modal = document.getElementById('join-modal');
-      if (modal) modal.classList.remove('active');
-      return;
-    }
-
-    if (e.target.closest('#confirm-join')) {
-      const subject = encodeURIComponent('Schlen联邦共和国入籍申请');
-      const body = encodeURIComponent(
-`称呼/昵称:
-联系方式(邮箱):
-所在地时区:
-
-申请理由:
-[请简单说明您为何想要加入Schlen联邦共和国]
-
-自我介绍:
-[请简单介绍一下自己]
-
-对Schlen的理解:
-[请描述您对液态民主的了解]
-
-期待与愿景:
-[您希望为Schlen贡献什么?]`);
-      window.location.href = `mailto:join@schlen.top?subject=${subject}&body=${body}`;
-      const modal = document.getElementById('join-modal');
-      if (modal) modal.classList.remove('active');
-      return;
-    }
-
-    // 点击外部关闭
-    const modal = document.getElementById('join-modal');
-    if (modal && e.target === modal && modal.classList.contains('active')) {
-      modal.classList.remove('active');
     }
   });
 }
@@ -411,9 +333,7 @@ function initPage(activePage) {
   initGA();
   renderHeader(activePage);
   renderFooter();
-  renderJoinModal();
   initThemeToggle();
-  initJoinModal();
   initHamburger();
   initWaline();
   initEasterEgg();

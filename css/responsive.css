@@ -200,54 +200,6 @@
         margin: 0 auto;
     }
 
-    /* 政府页面优化 */
-    .concept-cards,
-    .structure-grid,
-    .officials-list {
-        grid-template-columns: 1fr;
-    }
-
-    .process-flow {
-        flex-direction: column;
-    }
-
-    .process-arrow {
-        transform: rotate(90deg);
-    }
-
-    .process-step {
-        max-width: 100%;
-    }
-
-    .participation-list {
-        grid-template-columns: 1fr;
-    }
-
-    /* 公民页面优化 */
-    .benefits-grid,
-    .citizens-showcase {
-        grid-template-columns: 1fr;
-    }
-
-    .citizen-stats {
-        flex-direction: column;
-        gap: 5px;
-    }
-
-    .application-info {
-        grid-template-columns: 1fr;
-    }
-
-    .forum-topic {
-        flex-direction: column;
-        text-align: center;
-        gap: 10px;
-    }
-
-    .topic-status {
-        width: fit-content;
-        margin: 0 auto;
-    }
 
     /* 新闻页面优化 */
     .featured-news {
@@ -289,20 +241,6 @@
         padding: 0 10px;
     }
 
-    /* 弹窗优化 */
-    .modal-content {
-        padding: 30px 20px;
-        width: 95%;
-    }
-
-    .modal-actions {
-        flex-direction: column;
-    }
-
-    .btn-primary,
-    .btn-secondary {
-        width: 100%;
-    }
 }
 
 /* 小手机 (480px以下) */

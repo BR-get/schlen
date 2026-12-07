@@ -159,21 +159,9 @@
     background: var(--card-bg);
 }
 
-[data-theme="dark"] .modal-content {
-    background: var(--card-bg);
-}
 
-[data-theme="dark"] .modal-content p {
-    color: #adbac7;
-}
 
-[data-theme="dark"] .modal-desc {
-    color: #8b9bb5;
-}
 
-[data-theme="dark"] .close-btn:hover {
-    color: var(--text-dark);
-}
 
 [data-theme="dark"] .chinese {
     color: #8b9bb5;
@@ -196,15 +184,7 @@
     opacity: 0.9;
 }
 
-[data-theme="dark"] .btn-secondary {
-    border-color: #2d4a6a;
-    color: var(--text-dark);
-}
 
-[data-theme="dark"] .btn-secondary:hover {
-    border-color: var(--primary-color);
-    color: var(--primary-color);
-}
 
 [data-theme="dark"] .payment-plan {
     background: var(--card-bg);
