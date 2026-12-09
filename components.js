@@ -150,8 +150,7 @@ function injectCommonHead() {
     'https://unpkg.com/misans@4.1.0/lib/Normal/MiSans-Regular.min.css',
     'https://unpkg.com/misans@4.1.0/lib/Normal/MiSans-Medium.min.css',
     'https://unpkg.com/misans@4.1.0/lib/Normal/MiSans-Bold.min.css',
-    'https://unpkg.com/misans@4.1.0/lib/Normal/MiSans-Light.min.css',
-    'https://unpkg.com/@waline/client@v2/dist/waline.css'
+    'https://unpkg.com/misans@4.1.0/lib/Normal/MiSans-Light.min.css'
   ];
   links.forEach(href => {
     var link = document.createElement('link');
@@ -172,32 +171,6 @@ function initGA() {
   var s2 = document.createElement('script');
   s2.textContent = "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-BCG1K6EZ72')";
   document.head.appendChild(s2);
-}
-
-let _walineInit = false;
-function initWaline() {
-  if (_walineInit) return;
-  var el = document.getElementById('waline');
-  if (!el) return;
-  _walineInit = true;
-  var s = document.createElement('script');
-  s.src = 'https://unpkg.com/@waline/client@v2/dist/waline.js';
-  s.onload = function() {
-    Waline.init({
-      el: '#waline',
-      serverURL: 'https://blogwaline-gamma.vercel.app',
-      placeholder: '欢迎留言',
-      avatar: 'wavatar',
-      meta: ['nick', 'mail', 'link'],
-      requiredFields: ['nick'],
-      pageSize: 10,
-      lang: 'zh-CN',
-      highlight: true,
-      wordLimit: 500,
-      dark: 'html[data-theme="dark"]'
-    });
-  };
-  document.body.appendChild(s);
 }
 
 // ===== 隐藏彩蛋：输入 "schlen" 或连点页脚国名 5 次 =====
@@ -335,6 +308,5 @@ function initPage(activePage) {
   renderFooter();
   initThemeToggle();
   initHamburger();
-  initWaline();
   initEasterEgg();
 }
