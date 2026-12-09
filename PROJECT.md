@@ -23,7 +23,7 @@ Schlen 联邦共和国的静态网站，纯 HTML/CSS/JS，无构建工具、无�
 
 - `injectCommonHead()`：Font Awesome 6.5.1、MiSans 4.1.0、Pacifico
 - `initGA()`：Google Analytics `G-BCG1K6EZ72`
-- SchlenTalk：页面放置 `<div id="schlentalk" data-site="页面ID">` 并加载 `https://schlentalk.schlen.top/embed.js`（带相同 `data-site`）；embed.js 自行注入 `embed.css`
+- SchlenTalk：页面放置 `<div id="schlentalk" data-site="页面ID">` 并加载 `https://schlentalk.schlen.top/loader.js?ts=1`（带相同 `data-site`）；loader.js 自动拉取最新版 embed.js 与对应 CSS
 
 标准页面在 body 末尾加载 `components.js` 并调用 `initPage('pageId')`。该函数渲染 `#header-root` 和 `#footer-root`，并初始化主题切换、汉堡菜单和彩蛋。`components.js` 还会把无扩展名路径重定向到 `.html`（例如 `/about` → `/about.html`）。
 
@@ -51,7 +51,7 @@ Schlen 联邦共和国的静态网站，纯 HTML/CSS/JS，无构建工具、无�
 ## 新增页面
 
 1. 创建 HTML 文件，`<head>` 包含 charset、viewport、description、title、OG 标签、favicon，以及 `css/base.css`、`css/responsive.css`、`css/dark.css` 和页面样式文件。
-2. body 中加入 `#header-root` 和 `#footer-root`；需要评论时加入带 `data-site` 的 `<div id="schlentalk">`，并在 body 末尾加载 SchlenTalk `embed.js`。
+2. body 中加入 `#header-root` 和 `#footer-root`；需要评论时加入带 `data-site` 的 `<div id="schlentalk">`，并在 body 末尾加载 SchlenTalk `loader.js?ts=1`。
 3. body 末尾加载 `components.js` 并调用 `initPage('yourPageId')`。
 4. 在 `components.js` 的 `NAV_ITEMS` 或 `FOOTER_LINKS` 中加入新页面。
 5. 在 `css/` 中新增页面样式文件，并在该页面 `<head>` 中引用；通用样式、响应式和暗色样式由所有页面共同加载。
