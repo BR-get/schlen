@@ -39,7 +39,7 @@ Schlen 联邦共和国的静态网站，纯 HTML/CSS/JS，无构建工具、无�
 
 ## 全局约定
 
-- 人口数字 3：出现在 `index.html`、`about.html` 和 `news.html`，修改时全部同步。
+- 人口数字 5：出现在 `index.html`、`about.html` 和 `news.html`，修改时全部同步。
 - OG/Twitter 图片统一为 `https://schlen.top/国旗.png`。
 - `国旗.png` 实际尺寸为 6000*4000，`down.html` 下载卡片按此标注。
 - Telegram 群组：`https://t.me/+a7w9EUeKBThlY2Y5`；进群后引导到 `#SCHLEN治理部` 话题。
